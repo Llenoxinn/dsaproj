@@ -10,6 +10,7 @@
 | [Aux War](apps/02-aux-war.md) | Shared hangout music queue with boost tokens and fairness rules that stop one person hogging the speaker | MaxHeap, Deque, HashTable, Stack |
 | [Seatblock](apps/03-seatblock.md) | Group movie/concert seat finder that combines expired cart holds with neighboring open seats | AVL/BST, Doubly LinkedList, MinHeap, Queue |
 | [Locker 404](apps/04-locker-404.md) | Passphrase lockers for notes that self-destruct by timer or view count, plus timed capsules | HashTable, MinHeap, AVL/BST, Stack |
+| [Forkline](apps/05-forkline.md) | Branching story website with choice rewind and a live map showing unreachable endings | Tree, Stack, HashTable, VectorList |
 
 ## Games (Pending Replacement)
 
