@@ -22,6 +22,7 @@
 | [Alley Valet](games/03-alley-valet.md) | Rainy valet rush with 3 dead-end alleys and 1 two-way street curb lane racing soaking drivers | Stack, Deque, MinHeap, HashTable |
 | [Ferry Deck](games/04-ferry-deck.md) | Two-lane river ferry balancing weight left/right where Port A opens only the front ramp and Port B opens only the back | Deque, Queue, Stack, VectorList |
 | [Due Back](games/05-due-back.md) | 2 AM dorm borrow desk where shared gear must come back; buzz overdue borrowers before the line walks out | HashTable, MinHeap, Queue, Stack |
+| [Pigment Pot](games/06-pigment-pot.md) | 90-second paint mixer tapping 4 base colors into a cup before orders dry, scraping mistakes off the top | Stack, HashTable, MinHeap, VectorList |
 
 ## Tech Setup (Once We Pick)
 All data structures live in `core/dsa/*.hpp` in **C++17** (either custom zero-STL templates or thin STL wrappers—swappable without touching UI). UI runs via `cpp-httplib` + simple HTML page (apps), Raylib / Dear ImGui (games), or FTXUI (terminal). Full C++17 headers and build notes are in **[cpp-dsa-architecture.md](cpp-dsa-architecture.md)**.
