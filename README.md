@@ -13,14 +13,10 @@
 | [Forkline](apps/05-forkline.md) | Branching story website with choice rewind and a live map showing unreachable endings | Tree, Stack, HashTable, VectorList |
 | [Trade Ring](apps/06-trade-ring.md) | No-money campus swap board that spots 3–4 person barter loops when 1-for-1 trades fail | Graph, Queue, HashTable, Deque, VectorList |
 
-## Games (Pending Replacement)
+## Games
 
-| Game | File |
-|---|---|
-| Heist Architect | [01-heist-architect](games/01-heist-architect.md) |
-| Rumor Mill | [02-rumor-mill](games/02-rumor-mill.md) |
-| Chrono-Rail | [03-chrono-rail](games/03-chrono-rail.md) |
-| Alchemy Compiler | [04-alchemy-compiler](games/04-alchemy-compiler.md) |
+| Game | What it is | Data structures |
+|---|---|---|
 
 ## Tech Setup (Once We Pick)
 All data structures live in `core/dsa/*.hpp` in **C++17** (either custom zero-STL templates or thin STL wrappers—swappable without touching UI). UI runs via `cpp-httplib` + simple HTML page (apps), Raylib / Dear ImGui (games), or FTXUI (terminal). Full C++17 headers and build notes are in **[cpp-dsa-architecture.md](cpp-dsa-architecture.md)**.
