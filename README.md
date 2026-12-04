@@ -8,6 +8,7 @@
 |---|---|---|
 | [Blindline](apps/01-blindline.md) | Anonymous stranger chat where early-ditch victims jump to the front of the line and skipped pairs never re-match | Deque, AVL/BST, MinHeap, HashTable, VectorList |
 | [Aux War](apps/02-aux-war.md) | Shared hangout music queue with boost tokens and fairness rules that stop one person hogging the speaker | MaxHeap, Deque, HashTable, Stack |
+| [Seatblock](apps/03-seatblock.md) | Group movie/concert seat finder that combines expired cart holds with neighboring open seats | AVL/BST, Doubly LinkedList, MinHeap, Queue |
 
 ## Games (Pending Replacement)
 
