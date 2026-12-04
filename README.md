@@ -11,6 +11,7 @@
 | [Seatblock](apps/03-seatblock.md) | Group movie/concert seat finder that combines expired cart holds with neighboring open seats | AVL/BST, Doubly LinkedList, MinHeap, Queue |
 | [Locker 404](apps/04-locker-404.md) | Passphrase lockers for notes that self-destruct by timer or view count, plus timed capsules | HashTable, MinHeap, AVL/BST, Stack |
 | [Forkline](apps/05-forkline.md) | Branching story website with choice rewind and a live map showing unreachable endings | Tree, Stack, HashTable, VectorList |
+| [Trade Ring](apps/06-trade-ring.md) | No-money campus swap board that spots 3–4 person barter loops when 1-for-1 trades fail | Graph, Queue, HashTable, Deque, VectorList |
 
 ## Games (Pending Replacement)
 
