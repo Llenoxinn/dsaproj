@@ -18,6 +18,7 @@
 | Game | What it is | Data structures |
 |---|---|---|
 | [Bough](games/01-bough.md) | Hanging wire sculpture where falling weights tilt arms; click strained joints to twist and balance before they snap | AVL/BST, Queue, Stack |
+| [Kite Cut](games/02-kite-cut.md) | Rooftop kite fight where tail ribbons boost score and add drag; hit Space to snip your tail as bait | Doubly LinkedList, Queue, VectorList |
 
 ## Tech Setup (Once We Pick)
 All data structures live in `core/dsa/*.hpp` in **C++17** (either custom zero-STL templates or thin STL wrappers—swappable without touching UI). UI runs via `cpp-httplib` + simple HTML page (apps), Raylib / Dear ImGui (games), or FTXUI (terminal). Full C++17 headers and build notes are in **[cpp-dsa-architecture.md](cpp-dsa-architecture.md)**.
