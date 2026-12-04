@@ -6,6 +6,7 @@
 
 | App | What it is | Data structures |
 |---|---|---|
+| [Blindline](apps/01-blindline.md) | Anonymous stranger chat where early-ditch victims jump to the front of the line and skipped pairs never re-match | Deque, AVL/BST, MinHeap, HashTable, VectorList |
 
 ## Games (Pending Replacement)
 
